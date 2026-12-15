@@ -11,7 +11,7 @@ DEFAULT_TIMEZONE = "Asia/Jakarta"
 [[d1_databases]]
 binding = "DB"
 database_name = "ai-command-center-db"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "04bc08ec-7ec6-45b9-ba49-2e26371d63a9"
 
 [[r2_buckets]]
 binding = "MEDIA"
