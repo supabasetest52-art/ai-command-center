@@ -1,0 +1,31 @@
+name = "ai-command-center"
+main = "src/index.ts"
+compatibility_date = "2026-12-15"
+workers_dev = true
+
+[vars]
+APP_NAME = "AI COMMAND CENTER"
+APPROVAL_REQUIRED = "true"
+DEFAULT_TIMEZONE = "Asia/Jakarta"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ai-command-center-db"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+
+[[r2_buckets]]
+binding = "MEDIA"
+bucket_name = "ai-command-center-media"
+
+[[queues.producers]]
+binding = "TASK_QUEUE"
+queue = "ai-command-center-tasks"
+
+[[queues.consumers]]
+queue = "ai-command-center-tasks"
+max_batch_size = 5
+max_batch_timeout = 5
+max_retries = 3
+
+[triggers]
+crons = ["*/5 * * * *"]
